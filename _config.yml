@@ -62,7 +62,10 @@ include: null
 exclude: null
 ignore: null
 theme: icarus
-deploy:
-  type: git
-  repo: https://github.com/mouse-king26/mouse-king26.github.io.git
-  branch: main
+# 注意：本站由 GitHub Actions 从 main 分支构建并发布到 Pages，
+# 不要使用 `hexo deploy`（它会强制推送 public/ 到 main，覆盖源码历史）。
+# 如需恢复 hexo deploy，请把 branch 改成 gh-pages 之类的独立分支。
+# deploy:
+#   type: git
+#   repo: https://github.com/mouse-king26/mouse-king26.github.io.git
+#   branch: main
